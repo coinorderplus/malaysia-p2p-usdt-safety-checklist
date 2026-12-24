@@ -73,6 +73,7 @@ Other official channels: National Scam Response Centre (NSRC) hotline **997**, a
 
 - [Selling USDT via P2P in Malaysia: Semak Mule checks, third-party transfer interception and bank restriction document pack](https://merchant.coinorderplus.com/en/articles/semak-mule-p2p-usdt-verification-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Bank account frozen after selling USDT on P2P in Malaysia: why it happens and how sellers can reduce the risk](https://merchant.coinorderplus.com/en/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [Bank Account Frozen or Blocked at Maybank, CIMB or Other Malaysian Banks: A P2P Seller's Branch and Contact Checklist](https://merchant.coinorderplus.com/en/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [CoinOrder P2P Malaysia guide](https://p2p.coinorderplus.com/en/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 These are independent guides. Links on those sites may contain a referral code.
@@ -144,6 +145,7 @@ These are independent guides. Links on those sites may contain a referral code.
 
 - [马来西亚 P2P 卖 USDT 实操：Semak Mule 查核、第三方转账拦截与银行户口受限申诉材料清单](https://merchant.coinorderplus.com/zh/articles/semak-mule-p2p-usdt-verification-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [马来西亚 P2P 卖 USDT 银行户口被冻结：原因与下一步](https://merchant.coinorderplus.com/zh/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [Maybank、CIMB 等本地银行户口被冻结或被 block 怎么办？P2P 卖家联系银行与去分行沟通清单](https://merchant.coinorderplus.com/zh/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [CoinOrder P2P 马来西亚指南](https://p2p.coinorderplus.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 以上为独立指南。这些网站上的链接可能包含推荐码。
@@ -215,6 +217,7 @@ Saluran rasmi lain: talian Pusat Respons Penipuan Kebangsaan (NSRC) **997**, dan
 
 - [Jual USDT P2P di Malaysia: Semakan Semak Mule, sekat pindahan pihak ketiga dan senarai dokumen sekatan akaun bank](https://merchant.coinorderplus.com/ms/articles/semak-mule-p2p-usdt-verification-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Akaun bank dibekukan selepas jual USDT P2P](https://merchant.coinorderplus.com/ms/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [Akaun Maybank, CIMB dan Bank Lain Dibekukan atau Kena Block: Senarai Semak Hubungi Bank dan Ke Cawangan untuk Penjual P2P](https://merchant.coinorderplus.com/ms/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Panduan CoinOrder P2P Malaysia](https://p2p.coinorderplus.com/ms/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 Ini ialah panduan bebas. Pautan di laman tersebut mungkin mengandungi kod rujukan.
