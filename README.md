@@ -231,6 +231,20 @@ Saluran rasmi lain: talian Pusat Respons Penipuan Kebangsaan (NSRC) **997**, dan
 
 Ini ialah panduan bebas. Pautan di laman tersebut mungkin mengandungi kod rujukan.
 
+## Standalone guides
+
+These public guides can be read on their own:
+
+- [DuitNow RM10,000 limit and split payments: checklist for USDT sellers in Malaysia](guides/duitnow-rm10000-split-payments-malaysia.md)
+- [Bank asking for source of funds in Malaysia: what a P2P USDT seller can prepare](guides/bank-asking-source-of-funds-malaysia.md)
+- [How to avoid P2P USDT scams in Malaysia: checks before you release funds](guides/how-to-avoid-p2p-usdt-scams-malaysia.md)
+
+Independent CoinOrder P2P Malaysia landing pages:
+
+- [CoinOrder P2P Malaysia (English)](https://p2p.coinorderplus.com/en/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [CoinOrder P2P Malaysia（简体中文）](https://p2p.coinorderplus.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [CoinOrder P2P Malaysia (Bahasa Melayu)](https://p2p.coinorderplus.com/ms/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+
 ---
 
 Last updated / 最后更新 / Kemas kini terakhir: 25 December 2026
