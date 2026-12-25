@@ -75,6 +75,7 @@ Other official channels: National Scam Response Centre (NSRC) hotline **997**, a
 - [Bank account frozen after selling USDT on P2P in Malaysia: why it happens and how sellers can reduce the risk](https://merchant.coinorderplus.com/en/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Bank Account Frozen or Blocked at Maybank, CIMB or Other Malaysian Banks: A P2P Seller's Branch and Contact Checklist](https://merchant.coinorderplus.com/en/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Fake Transfer Receipts and "Release Now" Pressure: Verification Checklist for USDT Sellers in Malaysia](https://merchant.coinorderplus.com/en/articles/fake-transfer-receipt-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [DuitNow Temporary Limit and Split Payments: How USDT Sellers in Malaysia Check Each Incoming Payment and Keep a Separate Receiving Account](https://merchant.coinorderplus.com/en/articles/duitnow-split-payments-separate-account-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [CoinOrder P2P Malaysia guide](https://p2p.coinorderplus.com/en/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 These are independent guides. Links on those sites may contain a referral code.
@@ -148,6 +149,7 @@ These are independent guides. Links on those sites may contain a referral code.
 - [马来西亚 P2P 卖 USDT 银行户口被冻结：原因与下一步](https://merchant.coinorderplus.com/zh/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Maybank、CIMB 等本地银行户口被冻结或被 block 怎么办？P2P 卖家联系银行与去分行沟通清单](https://merchant.coinorderplus.com/zh/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [假转账收据与「快放币」催促：马来西亚 USDT 卖家放币前核验与应对清单](https://merchant.coinorderplus.com/zh/articles/fake-transfer-receipt-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [DuitNow 临时限额下买家分几笔付款：马来西亚 USDT 卖家怎样逐笔核对到账，并把收款户口与工资户口分开](https://merchant.coinorderplus.com/zh/articles/duitnow-split-payments-separate-account-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [CoinOrder P2P 马来西亚指南](https://p2p.coinorderplus.com/zh/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 以上为独立指南。这些网站上的链接可能包含推荐码。
@@ -221,10 +223,11 @@ Saluran rasmi lain: talian Pusat Respons Penipuan Kebangsaan (NSRC) **997**, dan
 - [Akaun bank dibekukan selepas jual USDT P2P](https://merchant.coinorderplus.com/ms/articles/bank-account-frozen-after-p2p-usdt-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Akaun Maybank, CIMB dan Bank Lain Dibekukan atau Kena Block: Senarai Semak Hubungi Bank dan Ke Cawangan untuk Penjual P2P](https://merchant.coinorderplus.com/ms/articles/malaysia-bank-account-restricted-branch-checklist/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Resit Palsu DuitNow dan Desakan "Lepaskan Cepat": Senarai Semak Penjual USDT di Malaysia](https://merchant.coinorderplus.com/ms/articles/fake-transfer-receipt-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
+- [Had Sementara DuitNow dan Bayaran Berpecah: Cara Penjual USDT di Malaysia Semak Setiap Kemasukan dan Asingkan Akaun Penerimaan daripada Akaun Gaji](https://merchant.coinorderplus.com/ms/articles/duitnow-split-payments-separate-account-usdt-seller-malaysia/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 - [Panduan CoinOrder P2P Malaysia](https://p2p.coinorderplus.com/ms/?utm_source=github&utm_medium=readme&utm_campaign=coinorder_checklist_20261224)
 
 Ini ialah panduan bebas. Pautan di laman tersebut mungkin mengandungi kod rujukan.
 
 ---
 
-Last updated / 最后更新 / Kemas kini terakhir: 24 December 2026
+Last updated / 最后更新 / Kemas kini terakhir: 25 December 2026
