@@ -238,6 +238,7 @@ These public guides can be read on their own:
 - [DuitNow RM10,000 limit and split payments: checklist for USDT sellers in Malaysia](guides/duitnow-rm10000-split-payments-malaysia.md)
 - [Bank asking for source of funds in Malaysia: what a P2P USDT seller can prepare](guides/bank-asking-source-of-funds-malaysia.md)
 - [How to avoid P2P USDT scams in Malaysia: checks before you release funds](guides/how-to-avoid-p2p-usdt-scams-malaysia.md)
+- [Check a scammer bank account in Malaysia: Semak Mule checklist before a P2P USDT trade](guides/check-scammer-bank-account-semak-mule-malaysia.md)
 
 Independent CoinOrder P2P Malaysia landing pages:
 
@@ -247,4 +248,4 @@ Independent CoinOrder P2P Malaysia landing pages:
 
 ---
 
-Last updated / 最后更新 / Kemas kini terakhir: 25 December 2026
+Last updated / 最后更新 / Kemas kini terakhir: 26 December 2026
